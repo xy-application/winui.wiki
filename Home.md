@@ -2,6 +2,6 @@ Welcome to the WinUI wiki!
 
 
 
-* [Install](Install.md)
+* [Install](./Install.md)
 
-* [System Actions](System-Actions.md)
+* [System Actions](./System-Actions.md)
